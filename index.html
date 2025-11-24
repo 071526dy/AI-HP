@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeCoding Lab - 30代からのバイブコーディング勉強会</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <link href="css/output.css" rel="stylesheet">
+
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Header / Logo -->
+    <header class="w-full max-w-[1440px] mx-auto px-6 py-6 absolute top-0 left-0 z-50">
+        <div class="font-inter font-bold text-xl tracking-tight text-brand-heading flex items-center gap-2">
+            <i data-lucide="code-2" class="w-6 h-6 text-brand-red"></i>
+            VibeCoding Lab
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="w-full max-w-[1440px] mx-auto overflow-hidden">
+
+        <!-- Hero Section -->
+        <section class="pt-32 pb-20 px-4 md:px-8 flex flex-col items-center text-center">
+            
+            <!-- Hero Video/Image -->
+            <div class="w-full max-w-4xl aspect-video bg-white rounded-3xl overflow-hidden shadow-sm mb-12 relative">
+                <!-- バナー動画（音声付き・コントロール表示） -->
+                <video controls loop playsinline muted class="w-full h-full object-cover" poster="images/Gemini_Generated_Image_6b7gig6b7gig6b7g.png">
+                    <source src="images/副業動画作成依頼と生成.mp4" type="video/mp4">
+                    お使いのブラウザは動画タグに対応していません。
+                </video>
+            </div>
+
+            <!-- Hero Text -->
+            <div class="max-w-3xl mx-auto space-y-8">
+                <h1 class="text-3xl md:text-5xl font-bold text-brand-heading leading-tight tracking-tight">
+                    副業スキルは<br class="hidden md:block" />
+                    AIコーディングで加速する。
+                </h1>
+                
+                <p class="text-base md:text-lg text-gray-600 font-medium leading-relaxed">
+                    未経験から、今日できることを一緒に増やしていく勉強会です。
+                </p>
+
+                <div class="pt-4">
+                    <a href="#register" class="btn-hover inline-flex items-center justify-center bg-brand-red text-white font-bold py-4 px-10 rounded-full text-lg shadow-lg">
+                        無料イベントに申込む
+                        <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Overview Section -->
+        <section class="py-20 px-4 md:px-8">
+            <div class="max-w-3xl mx-auto bg-brand-beige rounded-3xl p-8 md:p-12 soft-shadow border border-white/50">
+                <div class="flex items-center justify-center gap-3 mb-8">
+                    <i data-lucide="calendar-check" class="w-6 h-6 text-brand-red"></i>
+                    <h2 class="text-2xl font-bold text-brand-heading text-center">開催概要</h2>
+                </div>
+                
+                <div class="overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-[120px_1fr] gap-y-6 md:gap-y-4 text-sm md:text-base">
+                        
+                        <!-- Row 1 -->
+                        <div class="font-bold text-gray-500 flex items-center">開催日</div>
+                        <div class="font-medium text-brand-text py-2 border-b border-gray-200/60">毎週土曜日 15:00〜18:00</div>
+
+                        <!-- Row 2 -->
+                        <div class="font-bold text-gray-500 flex items-center">参加費</div>
+                        <div class="font-bold text-brand-red py-2 border-b border-gray-200/60 flex items-center gap-2">
+                            無料
+                            <span class="text-xs bg-red-100 text-brand-red px-2 py-0.5 rounded-full font-normal">先着順</span>
+                        </div>
+
+                        <!-- Row 3 -->
+                        <div class="font-bold text-gray-500 flex items-center">対象</div>
+                        <div class="font-medium text-brand-text py-2 border-b border-gray-200/60">副業したい初心者の方（未経験歓迎）</div>
+
+                        <!-- Row 4 -->
+                        <div class="font-bold text-gray-500 flex items-center">会場</div>
+                        <div class="font-medium text-brand-text py-2 border-b border-gray-200/60">フナイリバ（中目黒駅 徒歩5分）</div>
+
+                        <!-- Row 5 -->
+                        <div class="font-bold text-gray-500 flex items-center">定員</div>
+                        <div class="font-medium text-brand-text py-2 border-b border-gray-200/60">20名</div>
+
+                        <!-- Row 6 -->
+                        <div class="font-bold text-gray-500 flex items-center">持ち物</div>
+                        <div class="font-medium text-brand-text py-2">PC（レンタル相談可）</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Value Section -->
+        <section class="py-20 px-4 md:px-8">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-brand-heading mb-16">
+                    この勉強会で得られる3つのこと
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Value 1 -->
+                    <div class="bg-white rounded-[2rem] p-8 soft-shadow flex flex-col items-center text-center h-full hover:translate-y-[-5px] transition-transform duration-300">
+                        <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-brand-text">
+                            <i data-lucide="hand-metal" class="w-8 h-8 text-blue-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 text-brand-heading">実践形式で学ぶ<br>「バイブコーディング」</h3>
+                        <p class="text-gray-600 text-sm leading-7">
+                            講師と一緒にその場で手を動かすハンズオン形式。AI×ノーコードを使った開発の「最初の一歩」を、座学ではなく体験として学びます。
+                        </p>
+                    </div>
+
+                    <!-- Value 2 -->
+                    <div class="bg-white rounded-[2rem] p-8 soft-shadow flex flex-col items-center text-center h-full hover:translate-y-[-5px] transition-transform duration-300">
+                        <div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center mb-6 text-brand-text">
+                            <i data-lucide="briefcase" class="w-8 h-8 text-orange-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 text-brand-heading">初心者がこなせる<br>スモール案件の実務</h3>
+                        <p class="text-gray-600 text-sm leading-7">
+                            学習後は、実際の案件に近いミニタスクをお渡しします。「勉強して終わり」ではなく、副業としての小さな実績と自信が貯まります。
+                        </p>
+                    </div>
+
+                    <!-- Value 3 -->
+                    <div class="bg-white rounded-[2rem] p-8 soft-shadow flex flex-col items-center text-center h-full hover:translate-y-[-5px] transition-transform duration-300">
+                        <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center mb-6 text-brand-text">
+                            <i data-lucide="message-circle-question" class="w-8 h-8 text-green-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4 text-brand-heading">実案件も安心の<br>上級者サポート体制</h3>
+                        <p class="text-gray-600 text-sm leading-7">
+                            実際に案件をこなす際も、開発上級者にいつでも質問が可能。技術的な不安をすぐに解消できるため、安心して実務経験を積むことができます。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Content Section -->
+        <section class="py-20 px-4 md:px-8">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-brand-heading mb-12">
+                    レベルに合わせた体験内容
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Beginner Course -->
+                    <div class="bg-white rounded-[2rem] overflow-hidden soft-shadow border border-white/60 flex flex-col">
+                        <div class="h-48 bg-gray-100 relative">
+                            <img src="images/初心者向け.png" alt="初心者向け学習風景" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold tracking-wide">
+                                🔰 初心者向け
+                            </div>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-6 text-brand-heading border-b pb-4 border-gray-100">AI・ノーコード入門</h3>
+                            <ul class="space-y-4 text-gray-600 flex-1">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-green-400 shrink-0 mt-0.5"></i>
+                                    <span>Bubbleを使ったアプリ開発入門</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-green-400 shrink-0 mt-0.5"></i>
+                                    <span>面倒な作業の簡単な自動化体験</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-green-400 shrink-0 mt-0.5"></i>
+                                    <span>ChatGPTを使ったミニツール作成</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experienced Course -->
+                    <div class="bg-white rounded-[2rem] overflow-hidden soft-shadow border border-white/60 flex flex-col">
+                        <div class="h-48 bg-gray-100 relative">
+                            <img src="images/経験者向け.png" alt="経験者向け開発風景" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-xs font-bold tracking-wide">
+                                ⚡ 経験者向け
+                            </div>
+                        </div>
+                        <div class="p-8 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-6 text-brand-heading border-b pb-4 border-gray-100">実践スキルアップ</h3>
+                            <ul class="space-y-4 text-gray-600 flex-1">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="zap" class="w-5 h-5 text-orange-400 shrink-0 mt-0.5"></i>
+                                    <span>GPT活用アプリの開発</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="zap" class="w-5 h-5 text-orange-400 shrink-0 mt-0.5"></i>
+                                    <span>WebhookやAPI連携のハンズオン</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="zap" class="w-5 h-5 text-orange-400 shrink-0 mt-0.5"></i>
+                                    <span>“スモール案件模擬” 実践チャレンジ</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Session Section (New!) -->
+        <section class="py-20 px-4 md:px-8 bg-gradient-to-br from-white via-[#FFF5F5] to-white relative overflow-hidden">
+            <!-- Decorative circle -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-brand-red/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+
+            <div class="max-w-4xl mx-auto relative z-10">
+                <div class="text-center mb-12">
+                    <span class="inline-block py-1 px-3 rounded-full bg-brand-red/10 text-brand-red text-sm font-bold mb-4 tracking-wide">SPECIAL EVENT</span>
+                    <h2 class="text-2xl md:text-3xl font-bold text-brand-heading flex items-center justify-center gap-3">
+                        <i data-lucide="mic-vocal" class="w-8 h-8 text-brand-red"></i>
+                        ここだけの「特別講演」
+                    </h2>
+                    <p class="text-gray-500 mt-4 text-sm md:text-base">
+                        業界の最前線を知る専門家が、<br class="md:hidden">AIエンジニアリングの未来を語り尽くします。
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Session 1 -->
+                    <div class="bg-white rounded-2xl p-6 md:p-8 soft-shadow border-l-4 border-blue-400 flex flex-col md:flex-row gap-6 items-start md:items-center hover:shadow-lg transition-shadow">
+                        <div class="w-16 h-16 bg-blue-50 rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="cpu" class="w-8 h-8 text-blue-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg md:text-xl font-bold text-brand-heading mb-2">
+                                <span class="text-blue-500">Tech Trend</span><br>
+                                Google次世代モデル「Gemini 3」× AI Studioが描く、開発の特異点
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                最新モデルGemini 3とGoogle AI Studioの連携で、開発はどう変わるのか？AIネイティブな開発環境の"今"と"未来"を徹底解剖します。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Session 2 -->
+                    <div class="bg-white rounded-2xl p-6 md:p-8 soft-shadow border-l-4 border-orange-400 flex flex-col md:flex-row gap-6 items-start md:items-center hover:shadow-lg transition-shadow">
+                        <div class="w-16 h-16 bg-orange-50 rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="trending-up" class="w-8 h-8 text-orange-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg md:text-xl font-bold text-brand-heading mb-2">
+                                <span class="text-orange-500">Business Flow</span><br>
+                                "AI前提"で稼ぐ。AI駆動開発における「高単価案件」獲得ロードマップ
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                技術を身につけた後、どう仕事にするか？実際の案件取得フローから、クライアントへの提案、納品までの具体的プロセスを公開。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Session 3 -->
+                    <div class="bg-white rounded-2xl p-6 md:p-8 soft-shadow border-l-4 border-brand-red flex flex-col md:flex-row gap-6 items-start md:items-center hover:shadow-lg transition-shadow">
+                        <div class="w-16 h-16 bg-red-50 rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="rocket" class="w-8 h-8 text-brand-red"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg md:text-xl font-bold text-brand-heading mb-2">
+                                <span class="text-brand-red">Future Career</span><br>
+                                コードを書かない時代の生存戦略。これからの「エンジニアリング」の正体
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                AIがコーディングを担う時代、人間は何をすべきか？激変する開発現場で求められる「次世代エンジニア」の条件を語ります。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section class="py-16 px-4 md:px-8">
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white p-4 md:p-6 rounded-[2rem] soft-shadow">
+                    <div class="w-full aspect-[16/9] md:aspect-[21/9] bg-gray-200 rounded-xl overflow-hidden mb-6 relative grayscale hover:grayscale-0 transition-all duration-500">
+                        <!-- Pseudo Map (using an image for demo, iframe would go here) -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242.184976927587!2d139.6984903757862!3d35.64649897259831!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b4f6c075555%3A0x33200c817788819c!2z44OV44OK44Kk44Oq44OQ!5e0!3m2!1sja!2sjp!4v1700000000000!5m2!1sja!2sjp" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-bold text-brand-heading mb-2">フナイリバ</h3>
+                        <p class="text-brand-text mb-2">〒153-0061 東京都目黒区中目黒1-11-18</p>
+                        <div class="flex items-center justify-center gap-2 text-brand-red font-medium">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            東急東横線「中目黒駅」から徒歩5分
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="register" class="py-24 px-4 md:px-8 bg-[#FFF9F0] w-full flex flex-col items-center text-center mt-12">
+            <h2 class="text-2xl md:text-4xl font-bold text-brand-heading mb-10 leading-snug tracking-tight">
+                副業につながるスキルを、<br>
+                この日から一緒に。
+            </h2>
+            
+            <a href="#" class="btn-hover inline-flex items-center justify-center bg-brand-red text-white font-bold py-5 px-16 rounded-full text-xl shadow-xl">
+                無料イベントに申込む
+                <i data-lucide="chevron-right" class="ml-2 w-6 h-6"></i>
+            </a>
+            
+            <p class="mt-6 text-sm text-gray-500">
+                ※定員に達し次第、締め切らせていただきます
+            </p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-8 text-center text-gray-400 text-xs">
+            &copy; 2024 VibeCoding Lab. All Rights Reserved.
+        </footer>
+
+    </main>
+
+    <!-- Script to render icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

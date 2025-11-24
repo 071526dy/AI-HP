@@ -1,0 +1,15 @@
+{
+  "name": "vibecoding-lab",
+  "version": "1.0.0",
+  "description": "VibeCoding Lab - 30代からのバイブコーディング勉強会",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/output.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

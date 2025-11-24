@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+    background: linear-gradient(to right, #E8EEF1, #F9E8E6);
+    color: #333333;
+}
+
+.soft-shadow {
+    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.05);
+}
+
+.btn-hover {
+    transition: all 0.3s ease;
+}
+
+.btn-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px rgba(255, 106, 90, 0.4);
+}
